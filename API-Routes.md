@@ -23,12 +23,6 @@
   * Method: GET
   * URL:  /api/users/:userId`
 
-### Get all subreddits a user is subscribed to
-* Require Authentication: true
-* Request 
-  * Method: GET
-  * URL: /api/users/:userId/subreddits`
-
 ### Get all posts for a user's subscriptions (Home)
 * Require Authentication: true
 * Request 
@@ -115,3 +109,9 @@
 * Request 
   * Method: POST
   * URL: /api/subreddits/:subredditId/join
+
+### Get all subreddits the logged in user is subscribed to
+* Require Authentication: true
+* Request 
+  * Method: GET
+  * URL: /api/subreddits/subscriptions`
