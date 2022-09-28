@@ -23,12 +23,6 @@
   * Method: GET
   * URL:  /api/users/:userId`
 
-### Get all posts for a user's subscriptions (Home)
-* Require Authentication: true
-* Request 
-  * Method: GET
-  * URL: /api/users/:userId/posts
-
 ### Get all posts authored by a user (Profile)
 * Require Authentication: true
 * Request 
@@ -63,6 +57,12 @@
 
 ### Get all posts (All)
 * Require Authentication: false
+* Request 
+  * Method: GET
+  * URL: /api/posts/all
+
+### Get all posts for the logged in user's subscriptions (Home)
+* Require Authentication: true
 * Request 
   * Method: GET
   * URL: /api/posts
