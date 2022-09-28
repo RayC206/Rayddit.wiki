@@ -44,7 +44,7 @@
 
 ## Posts
 ### Create a post
-* Require Authentication: false
+* Require Authentication: True
 * Request 
   * Method: POST
   * URL: /api/posts
