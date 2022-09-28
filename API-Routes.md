@@ -65,7 +65,7 @@
 * Require Authentication: true
 * Request 
   * Method: GET
-  * URL: /api/posts
+  * URL: /api/posts/home
 
 ### Upvote/Downvote post
 * Require Authentication: false
