@@ -73,6 +73,12 @@
   * Method: POST
   * URL: /api/posts/:postId/votes
 
+### Get all comments for a post (including replies)
+* Require Authentication: false
+* Request 
+  * Method: GET
+  * URL: /api/posts/:postId/comments
+
 ## Subreddits
 ### Create a subreddit
 * Require Authentication: false
@@ -115,3 +121,28 @@
 * Request 
   * Method: GET
   * URL: /api/subreddits/subscriptions`
+
+## Comments
+### Create a comment
+* Require Authentication: True
+* Request 
+  * Method: POST
+  * URL: /api/comments
+
+### Edit a comment
+* Require Authentication: true
+* Request 
+  * Method: PUT
+  * URL: /api/comments/:commentId
+
+### Delete a comment
+* Require Authentication: true
+* Request 
+  * Method: DELETE
+  * URL: /api/comments/:commentId
+
+### Get details of a comment (including replies)
+* Require Authentication: false
+* Request 
+  * Method: GET
+  * URL: /api/comments/:commentId
