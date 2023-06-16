@@ -1,4 +1,4 @@
-## Users
+## Fighter
 ### Create a user
 * Require Authentication: false
 * Request 
